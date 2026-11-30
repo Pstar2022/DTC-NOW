@@ -207,8 +207,10 @@
     .ex-meta { font-size: 0.8rem; color: var(--text-mid); margin-top: 0.8rem; }
     .ex-arrow { text-align: center; font-size: 2rem; color: var(--gold); }
     @media (max-width: 859px) { .ex-arrow { transform: rotate(90deg); } }
-    .ex-art { position: relative; border-radius: 0.8rem; overflow: hidden; aspect-ratio: 4 / 5; box-shadow: 0 16px 40px rgba(30,10,76,0.25); }
-    .ex-art img { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ex-art { position: relative; border-radius: 0.8rem; overflow: hidden; min-height: 240px; box-shadow: 0 16px 40px rgba(30,10,76,0.25); justify-self: center; width: fit-content; max-width: 100%; }
+    .ex-art:has(img) { min-height: 0; }
+    .ex-art img { position: relative; z-index: 1; width: auto; max-width: 100%; height: auto; max-height: 560px; display: block; }
+    @media (min-width: 860px) { .example { grid-template-columns: 1fr 60px 1.1fr; } }
     .ex-art .ph { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; color: rgba(255,255,255,0.9); text-align: center; padding: 1.5rem; font-family: 'DM Serif Display', serif; font-size: 1.3rem; }
     .ex-art .ph small { font-family: 'Inter', sans-serif; font-size: 0.78rem; opacity: 0.75; margin-top: 0.4rem; }
 
@@ -616,17 +618,17 @@ const ORDER_EMAIL = 'info@purplestarsigns.com';
    ───────────────────────────────────────────────────────── */
 const STYLES = [
   { id: 'rws',      tag: 'Classic · Public Domain', name: 'Classic Rider–Waite',
-    desc: 'The timeless 1909 look — bold ink lines, flat storybook color, and the symbols every reader knows.',
-    image: 'image/tarot/style-rider-waite.jpg', color: 'linear-gradient(160deg,#c2410c,#facc15)', extra: 0 },
-  { id: 'vangogh',  tag: 'Purple Star Original', name: 'Van Gogh Series',
-    desc: 'Swirling skies, thick brushstrokes, and glowing color — your reading as a starry-night painting.',
-    image: 'image/tarot/style-van-gogh.jpg', color: 'linear-gradient(160deg,#1e3a8a,#facc15)', extra: 0 },
-  { id: 'shadow',   tag: 'Purple Star Original', name: 'Awakened Shadow Series',
-    desc: 'Dark, dreamy, and cosmic — deep purples and gold light pulling meaning out of the shadows.',
-    image: 'image/tarot/style-awakened-shadow.jpg', color: 'linear-gradient(160deg,#0f0526,#7c3aed)', extra: 0 },
-  { id: 'diorama',  tag: 'Purple Star Original', name: 'Diorama Stack',
-    desc: 'Layered, 3-D paper-cut depth — your cards built into a scene you can almost step into.',
-    image: 'image/tarot/style-diorama.jpg', color: 'linear-gradient(160deg,#065f46,#a78bfa)', extra: 0 },
+    desc: 'The timeless tarot look — ink lines, soft watercolor, and the symbols every reader knows, gathered into one scene.',
+    image: 'image/tarot/classic-illustrated-reading.webp', color: 'linear-gradient(160deg,#c2410c,#facc15)', extra: 0 },
+  { id: 'diorama',  tag: 'Purple Star Original', name: 'Diorama',
+    desc: 'Your reading built as a 3-D scene inside a gold-framed glass case — crystals, objects, and color you can almost step into.',
+    image: 'image/tarot/diorama-voyages-core.webp', color: 'linear-gradient(160deg,#065f46,#a78bfa)', extra: 0 },
+  { id: 'gilded',   tag: 'Purple Star Original', name: 'Gilded Relief',
+    desc: 'Your cards sculpted in raised brass and gold, like an heirloom plaque — rich, timeless, and made to last.',
+    image: 'image/tarot/gilded-relief-chariot.webp', color: 'linear-gradient(160deg,#3f2d0c,#d4a537)', extra: 0 },
+  { id: 'cosmic',   tag: 'Purple Star Original', name: 'Cosmic Deck',
+    desc: 'Bright, detailed, and full of galaxies — classic tarot characters reimagined among the stars.',
+    image: 'image/tarot/cosmic-jester-fool.webp', color: 'linear-gradient(160deg,#0f0526,#7c3aed)', extra: 0 },
   { id: 'custom',   tag: 'Ask Us', name: 'Something Else',
     desc: 'Have a different style in mind? Describe it in your reading notes and we\'ll quote it.',
     image: '', color: 'linear-gradient(160deg,#4c1d95,#d4a537)', extra: 0 },
@@ -674,28 +676,39 @@ const SPREADS = {
    ───────────────────────────────────────────────────────── */
 const EXAMPLES = [
   {
-    title: 'The Year I Began Again',
-    style: 'Van Gogh Series',
-    format: '16×20 Gallery Canvas',
+    title: 'New Beginnings, Justly Earned',
+    style: 'Gilded Relief',
     cards: [
-      { pos: 'Past',    card: 'The Tower' },
-      { pos: 'Present', card: 'Eight of Cups' },
-      { pos: 'Future',  card: 'The Star' },
+      { pos: 'Card 1', card: 'Ace of Pentacles' },
+      { pos: 'Card 2', card: 'Justice' },
+      { pos: 'Card 3', card: 'Ace of Swords' },
+      { pos: 'Card 4', card: 'Queen of Pentacles' },
     ],
-    reading: 'The Tower showed the life that had to fall apart — the job, the house, the old version of me. The Eight of Cups is me walking away from what no longer fills me, even though it hurts. And the Star says healing is coming: hope, calm water, and a sky full of light waiting on the other side.',
-    art: 'image/tarot/example-1.jpg',
+    reading: 'A new opportunity is being offered — something solid and real. Justice says it comes because the work was done honestly and fairly. The Ace of Swords brings a clear mind and the courage to cut through doubt, and the Queen of Pentacles shows who I become: grounded, generous, and secure.',
+    art: 'image/tarot/gilded-new-beginnings.webp',
   },
   {
-    title: 'Room to Bloom',
-    style: 'Awakened Shadow Series',
-    format: '11×14 Fine Art Print',
+    title: 'The Turning Season',
+    style: 'Classic Rider–Waite',
     cards: [
-      { pos: 'Mind',   card: 'Two of Swords', reversed: true },
-      { pos: 'Body',   card: 'The Empress' },
-      { pos: 'Spirit', card: 'Ace of Wands' },
+      { pos: 'Card 1', card: 'Ace of Pentacles' },
+      { pos: 'Card 2', card: 'The Empress' },
+      { pos: 'Card 3', card: 'Wheel of Fortune' },
+      { pos: 'Card 4', card: 'The Hermit' },
     ],
-    reading: 'The reversed Two of Swords said I finally stopped avoiding a decision I\'d been stuck on. The Empress asked me to slow down and care for my body like a garden. The Ace of Wands is the spark — a creative fire that is just getting started.',
-    art: 'image/tarot/example-2.jpg',
+    reading: 'A gift is placed in my hand — a new start I can actually hold. The Empress says to nurture it and let it grow in its own time. The Wheel of Fortune reminds me the season is turning in my favor, and the Hermit lights the way: trust my own inner guidance as I walk forward.',
+    art: 'image/tarot/classic-illustrated-reading.webp',
+  },
+  {
+    title: 'The Voyage\'s Core',
+    style: 'Diorama',
+    cards: [
+      { pos: 'Balance',     card: 'Temperance' },
+      { pos: 'Transfigure', card: 'Death' },
+      { pos: 'Illumination', card: 'The Star' },
+    ],
+    reading: 'Balance first — blending the old and the new without spilling a drop. Then transformation: letting the old shape fall away so something clearer can form. And finally illumination — the light that comes through once everything is in its right place.',
+    art: 'image/tarot/diorama-voyages-core.webp',
   },
 ];
 
@@ -924,7 +937,7 @@ function renderExamples() {
           </div>`).join('')}
         </div>
         <p class="ex-reading">"${esc(ex.reading)}"</p>
-        <p class="ex-meta">✦ ${esc(ex.style)} · ${esc(ex.format)}</p>
+        <p class="ex-meta">✦ Art style: ${esc(ex.style)}${ex.format ? ' · ' + esc(ex.format) : ''}</p>
       </div>
       <div class="ex-arrow" aria-hidden="true">➜</div>
       <div class="ex-art" style="background:linear-gradient(160deg,#1e0a4c,${n % 2 ? '#7c3aed' : '#b45309'})">
