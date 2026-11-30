@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarot Card Reading Art | Your Reading as a Canvas or Print — Purple Star Signs</title>
+  <meta name="description" content="Turn your 3 or 4 card tarot reading into one-of-a-kind art. Choose Classic Rider–Waite or an original Purple Star deck style, then get it as a fine art print or gallery canvas. Made in-house in Concord, NC." />
+  <link rel="canonical" href="https://purplestarsigns.com/tarot-card-reading-art" />
+  <meta property="og:title" content="Your Tarot Reading, Made Into Art — Purple Star Signs" />
+  <meta property="og:description" content="Tell us your cards and what they meant to you. We turn your reading into a custom print or canvas." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://purplestarsigns.com/tarot-card-reading-art" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --purple:        #7c3aed;
+      --purple-dark:   #4c1d95;
+      --purple-deep:   #1e0a4c;
+      --purple-light:  #a78bfa;
+      --purple-pale:   #ede9fe;
+      --purple-subtle: #f5f3ff;
+      --gold:          #d4a537;
+      --gold-pale:     #fbf3dc;
+      --text-dark:     #1a1a2e;
+      --text-mid:      #5a5a7a;
+      --border:        #ddd6fe;
+      --white:         #ffffff;
+      --radius:        1rem;
+      --radius-pill:   999px;
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--white);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+    a { color: var(--purple); }
+
+    /* ─── NAV (same as shop.html) ───────────────────────── */
+    nav {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 0.75rem 1.5rem;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 0.75rem;
+      position: sticky; top: 0; z-index: 100;
+    }
+    .nav-logo { display: flex; align-items: center; text-decoration: none; }
+    .nav-logo-text { font-family: 'DM Serif Display', serif; font-size: 1.05rem; color: var(--purple); white-space: nowrap; }
+    .nav-toggle {
+      display: flex; align-items: center; justify-content: center;
+      background: none; border: 1.5px solid var(--border); border-radius: 6px;
+      width: 38px; height: 38px; font-size: 1.15rem; cursor: pointer;
+      color: var(--text-dark); margin-left: auto; flex-shrink: 0;
+    }
+    .nav-links {
+      display: none; list-style: none; position: absolute; top: 100%; left: 0; right: 0;
+      background: var(--white); border-bottom: 1px solid var(--border);
+      flex-direction: column; padding: 0.5rem 1.5rem 1rem; z-index: 99;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    }
+    .nav-links.open { display: flex; }
+    .nav-links li { border-bottom: 1px solid var(--purple-subtle); }
+    .nav-links li:last-child { border-bottom: none; }
+    .nav-links a { text-decoration: none; color: var(--text-dark); font-size: 0.95rem; font-weight: 500; padding: 0.7rem 0; display: block; }
+    .nav-links a:hover, .nav-links a.active { color: var(--purple); }
+    .nav-links a.active { font-weight: 600; }
+    .nav-quote { color: var(--purple) !important; font-weight: 700 !important; }
+    @media (min-width: 681px) {
+      nav { position: relative; }
+      .nav-toggle { display: none; }
+      .nav-links { display: flex !important; position: static; flex-direction: row; align-items: center; background: none; border: none; padding: 0; box-shadow: none; gap: 1.1rem; }
+      .nav-links li { border: none; }
+      .nav-links a { padding: 0; font-size: 0.88rem; display: inline; }
+    }
+
+    /* ─── BUTTONS ───────────────────────────────────────── */
+    .btn-primary {
+      background: var(--purple); color: var(--white); border: none; border-radius: var(--radius-pill);
+      padding: 0.75rem 1.6rem; font-size: 0.95rem; font-weight: 600; cursor: pointer;
+      text-decoration: none; display: inline-block; transition: background 0.2s, transform 0.15s;
+    }
+    .btn-primary:hover { background: var(--purple-dark); transform: translateY(-1px); }
+    .btn-gold { background: var(--gold); color: var(--purple-deep); }
+    .btn-gold:hover { background: #e7bb4f; }
+    .btn-ghost {
+      background: transparent; color: rgba(255,255,255,0.92); border: 1.5px solid rgba(255,255,255,0.45);
+      border-radius: var(--radius-pill); padding: 0.75rem 1.6rem; font-size: 0.95rem; font-weight: 600;
+      cursor: pointer; text-decoration: none; display: inline-block;
+    }
+    .btn-ghost:hover { background: rgba(255,255,255,0.1); }
+    .btn-outline {
+      background: var(--white); color: var(--purple); border: 1.5px solid var(--purple);
+      border-radius: var(--radius-pill); padding: 0.6rem 1.3rem; font-size: 0.9rem; font-weight: 600; cursor: pointer;
+    }
+    .btn-outline:hover { background: var(--purple-subtle); }
+
+    /* ─── HERO ──────────────────────────────────────────── */
+    .hero {
+      background:
+        radial-gradient(circle at 80% 20%, rgba(212,165,55,0.18), transparent 40%),
+        linear-gradient(135deg, #1e0a4c 0%, #4c1d95 55%, #7c3aed 100%);
+      color: var(--white);
+      padding: 4.5rem 1.5rem 5rem;
+      overflow: hidden;
+    }
+    .hero-inner { max-width: 1100px; margin: 0 auto; display: grid; gap: 3rem; align-items: center; }
+    @media (min-width: 860px) { .hero-inner { grid-template-columns: 1.1fr 0.9fr; } }
+    .badge {
+      display: inline-block; border: 1.5px solid rgba(255,255,255,0.4); border-radius: var(--radius-pill);
+      padding: 0.3rem 1rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase; color: rgba(255,255,255,0.9); margin-bottom: 1.25rem;
+    }
+    .hero h1 { font-family: 'DM Serif Display', serif; font-size: clamp(2.1rem, 6vw, 3.3rem); line-height: 1.12; margin-bottom: 1.1rem; }
+    .hero h1 span { color: var(--gold); }
+    .hero p { font-size: 1.05rem; color: rgba(255,255,255,0.82); max-width: 540px; margin-bottom: 2rem; }
+    .hero-btns { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+    .hero-note { margin-top: 1.25rem; font-size: 0.85rem; color: rgba(255,255,255,0.65); }
+
+    /* fanned cards illustration */
+    .hero-fan { position: relative; height: 300px; display: flex; justify-content: center; align-items: center; }
+    .fan-card {
+      position: absolute; width: 130px; height: 220px; border-radius: 12px;
+      background: linear-gradient(160deg, #2e1065, #1e0a4c);
+      border: 2px solid var(--gold);
+      box-shadow: 0 18px 40px rgba(0,0,0,0.4);
+      display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+      padding: 0.8rem 0.5rem; color: var(--gold); text-align: center;
+    }
+    .fan-card .numeral { font-family: 'DM Serif Display', serif; font-size: 1rem; }
+    .fan-card .glyph { font-size: 2.6rem; line-height: 1; }
+    .fan-card .cname { font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; }
+    .fan-card:nth-child(1) { transform: translateX(-110px) rotate(-14deg); }
+    .fan-card:nth-child(2) { transform: translateX(-37px) rotate(-5deg); }
+    .fan-card:nth-child(3) { transform: translateX(37px) rotate(5deg); }
+    .fan-card:nth-child(4) { transform: translateX(110px) rotate(14deg); }
+    @media (max-width: 420px) {
+      .fan-card { width: 96px; height: 165px; }
+      .fan-card .glyph { font-size: 1.9rem; }
+      .fan-card:nth-child(1) { transform: translateX(-84px) rotate(-14deg); }
+      .fan-card:nth-child(2) { transform: translateX(-28px) rotate(-5deg); }
+      .fan-card:nth-child(3) { transform: translateX(28px) rotate(5deg); }
+      .fan-card:nth-child(4) { transform: translateX(84px) rotate(14deg); }
+      .hero-fan { height: 230px; }
+    }
+
+    /* ─── SECTIONS ──────────────────────────────────────── */
+    .section { padding: 4rem 1.5rem; }
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+    .bg-subtle { background: var(--purple-subtle); }
+    .badge-outline {
+      display: inline-block; border: 1.5px solid var(--border); border-radius: var(--radius-pill);
+      padding: 0.3rem 1rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--text-mid); margin-bottom: 1rem; background: var(--white);
+    }
+    h2 { font-family: 'DM Serif Display', serif; font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.2; margin-bottom: 0.5rem; }
+    h2 span { color: var(--purple); }
+    .section-sub { color: var(--text-mid); font-size: 1rem; max-width: 620px; margin-bottom: 2.5rem; }
+
+    /* ─── STEPS ─────────────────────────────────────────── */
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.25rem; counter-reset: step; }
+    .step {
+      background: var(--white); border: 1.5px solid var(--border); border-radius: var(--radius);
+      padding: 1.5rem; position: relative;
+    }
+    .step::before {
+      counter-increment: step; content: counter(step);
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 34px; height: 34px; border-radius: 50%; background: var(--purple); color: var(--white);
+      font-weight: 700; margin-bottom: 0.75rem;
+    }
+    .step h3 { font-size: 1.02rem; margin-bottom: 0.35rem; }
+    .step p { font-size: 0.9rem; color: var(--text-mid); }
+
+    /* ─── EXAMPLES (reading → art) ──────────────────────── */
+    .examples { display: grid; gap: 2rem; }
+    .example {
+      display: grid; gap: 1.5rem; align-items: center;
+      background: var(--white); border: 1.5px solid var(--border); border-radius: var(--radius); padding: 1.5rem;
+    }
+    @media (min-width: 860px) {
+      .example { grid-template-columns: 1fr 70px 1fr; padding: 2rem; }
+      .example:nth-child(even) .ex-art { order: -2; }
+      .example:nth-child(even) .ex-arrow { order: -1; transform: scaleX(-1); }
+    }
+    .ex-cards { display: flex; gap: 0.6rem; margin: 0.6rem 0 1rem; flex-wrap: wrap; }
+    .ex-card {
+      width: 84px; height: 140px; border-radius: 8px; border: 1.5px solid var(--gold);
+      background: linear-gradient(160deg, #2e1065, #1e0a4c); color: var(--gold);
+      display: flex; flex-direction: column; justify-content: space-between; align-items: center;
+      padding: 0.45rem 0.3rem; text-align: center; font-size: 0.62rem; font-weight: 600; line-height: 1.2;
+      position: relative; overflow: hidden;
+    }
+    .ex-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .ex-card .p { font-size: 0.55rem; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.75; }
+    .ex-card .g { font-size: 1.5rem; }
+    .ex-card.rev .nm { transform: rotate(180deg); }
+    .ex-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--purple); }
+    .ex-title { font-family: 'DM Serif Display', serif; font-size: 1.45rem; line-height: 1.2; margin-bottom: 0.25rem; }
+    .ex-reading { font-size: 0.93rem; color: var(--text-mid); border-left: 3px solid var(--gold); padding-left: 0.9rem; font-style: italic; }
+    .ex-meta { font-size: 0.8rem; color: var(--text-mid); margin-top: 0.8rem; }
+    .ex-arrow { text-align: center; font-size: 2rem; color: var(--gold); }
+    @media (max-width: 859px) { .ex-arrow { transform: rotate(90deg); } }
+    .ex-art { position: relative; border-radius: 0.8rem; overflow: hidden; min-height: 240px; box-shadow: 0 16px 40px rgba(30,10,76,0.25); justify-self: center; width: fit-content; max-width: 100%; }
+    .ex-art:has(img) { min-height: 0; }
+    .ex-art img { position: relative; z-index: 1; width: auto; max-width: 100%; height: auto; max-height: 560px; display: block; }
+    @media (min-width: 860px) { .example { grid-template-columns: 1fr 60px 1.1fr; } }
+    .ex-art .ph { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; color: rgba(255,255,255,0.9); text-align: center; padding: 1.5rem; font-family: 'DM Serif Display', serif; font-size: 1.3rem; }
+    .ex-art .ph small { font-family: 'Inter', sans-serif; font-size: 0.78rem; opacity: 0.75; margin-top: 0.4rem; }
+
+    /* ─── STYLE CARDS ───────────────────────────────────── */
+    .style-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1.25rem; }
+    .style-card {
+      border: 2px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--white);
+      cursor: pointer; text-align: left; font: inherit; color: inherit; display: flex; flex-direction: column;
+      transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+    }
+    .style-card:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(124,58,237,0.12); }
+    .style-card.selected { border-color: var(--purple); box-shadow: 0 0 0 3px rgba(124,58,237,0.2); }
+    .style-img { aspect-ratio: 3 / 4; position: relative; overflow: hidden; }
+    .style-img img { width: 100%; height: 100%; object-fit: cover; display: block; position: relative; z-index: 1; }
+    .style-img .ph {
+      position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      color: rgba(255,255,255,0.9); font-family: 'DM Serif Display', serif; font-size: 1.3rem; text-align: center; padding: 1rem;
+    }
+    .style-img .ph small { font-family: 'Inter', sans-serif; font-size: 0.75rem; opacity: 0.75; margin-top: 0.4rem; }
+    .style-info { padding: 1rem 1.1rem 1.2rem; flex: 1; }
+    .style-tag { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--purple); }
+    .style-name { font-weight: 700; font-size: 1.05rem; margin: 0.15rem 0 0.35rem; }
+    .style-desc { font-size: 0.88rem; color: var(--text-mid); }
+    .style-check { display: none; position: absolute; top: 10px; right: 10px; z-index: 2; background: var(--purple); color: #fff; border-radius: 50%; width: 30px; height: 30px; align-items: center; justify-content: center; font-weight: 700; }
+    .style-card.selected .style-check { display: flex; }
+
+    /* ─── PRICING TABLE ─────────────────────────────────── */
+    .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
+    .price-box { background: var(--white); border: 1.5px solid var(--border); border-radius: var(--radius); padding: 1.5rem; }
+    .price-box.featured { border-color: var(--gold); box-shadow: 0 10px 30px rgba(212,165,55,0.18); }
+    .price-box h3 { font-family: 'DM Serif Display', serif; font-size: 1.35rem; font-weight: 400; }
+    .price-box .pb-sub { font-size: 0.86rem; color: var(--text-mid); margin-bottom: 1rem; }
+    .price-box ul { list-style: none; }
+    .price-box li { display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px dashed var(--border); font-size: 0.95rem; }
+    .price-box li:last-child { border-bottom: none; }
+    .price-box li b { color: var(--purple-dark); }
+    .pill-gold { display: inline-block; background: var(--gold-pale); color: #8a6411; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; border-radius: var(--radius-pill); padding: 0.2rem 0.7rem; margin-bottom: 0.5rem; }
+
+    /* ─── ORDER BUILDER ─────────────────────────────────── */
+    .builder { display: grid; gap: 2rem; align-items: start; }
+    @media (min-width: 940px) { .builder { grid-template-columns: 1fr 360px; } }
+    .panel { background: var(--white); border: 1.5px solid var(--border); border-radius: var(--radius); padding: 1.5rem; }
+    .panel + .panel { margin-top: 1.25rem; }
+    .panel h3 { font-size: 1.1rem; margin-bottom: 0.25rem; display: flex; align-items: center; gap: 0.5rem; }
+    .panel h3 .n { display: inline-flex; width: 26px; height: 26px; border-radius: 50%; background: var(--purple); color: #fff; font-size: 0.8rem; align-items: center; justify-content: center; }
+    .panel .hint { font-size: 0.86rem; color: var(--text-mid); margin-bottom: 1rem; }
+
+    label.lbl { display: block; font-size: 0.82rem; font-weight: 600; margin-bottom: 0.3rem; }
+    select, input[type=text], input[type=email], input[type=tel], textarea {
+      width: 100%; font: inherit; font-size: 0.95rem; padding: 0.65rem 0.8rem;
+      border: 1.5px solid var(--border); border-radius: 0.6rem; background: var(--white); color: var(--text-dark);
+    }
+    select:focus, input:focus, textarea:focus { outline: none; border-color: var(--purple); box-shadow: 0 0 0 3px rgba(124,58,237,0.15); }
+    textarea { min-height: 130px; resize: vertical; }
+    .row { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); margin-bottom: 1rem; }
+
+    .seg { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+    .seg button {
+      border: 1.5px solid var(--border); background: var(--white); border-radius: var(--radius-pill);
+      padding: 0.5rem 1.1rem; font: inherit; font-size: 0.9rem; font-weight: 600; color: var(--text-mid); cursor: pointer;
+    }
+    .seg button.on { border-color: var(--purple); background: var(--purple); color: #fff; }
+
+    .card-rows { display: grid; gap: 0.9rem; }
+    .card-row { display: grid; grid-template-columns: 1fr; gap: 0.5rem; padding: 0.9rem; border-radius: 0.75rem; background: var(--purple-subtle); }
+    @media (min-width: 560px) { .card-row { grid-template-columns: 150px 1fr 120px; align-items: end; } }
+    .card-row .pos-label { font-weight: 700; font-size: 0.9rem; color: var(--purple-dark); }
+    .card-row .pos-label small { display: block; font-weight: 500; color: var(--text-mid); font-size: 0.75rem; }
+    .card-row input[type=text] { padding: 0.45rem 0.6rem; font-size: 0.85rem; }
+
+    .opt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 0.6rem; }
+    .opt {
+      border: 1.5px solid var(--border); border-radius: 0.75rem; padding: 0.75rem; cursor: pointer; background: var(--white);
+      font: inherit; text-align: left; color: inherit;
+    }
+    .opt b { display: block; font-size: 0.95rem; }
+    .opt span { font-size: 0.82rem; color: var(--text-mid); }
+    .opt.on { border-color: var(--purple); background: var(--purple-subtle); box-shadow: 0 0 0 2px rgba(124,58,237,0.15); }
+
+    .check { display: flex; gap: 0.6rem; align-items: flex-start; font-size: 0.9rem; margin-top: 0.75rem; cursor: pointer; }
+    .check input { margin-top: 0.3rem; accent-color: var(--purple); width: 18px; height: 18px; flex-shrink: 0; }
+
+    /* summary / preview */
+    .summary { position: sticky; top: 1rem; }
+    .summary .panel { border-color: var(--purple-light); }
+    .spread-preview {
+      background: linear-gradient(160deg, #1e0a4c, #4c1d95); border-radius: 0.8rem; padding: 1.25rem 0.75rem;
+      display: flex; justify-content: center; gap: 0.5rem; margin-bottom: 1rem; min-height: 170px; align-items: center;
+    }
+    .mini {
+      width: 70px; height: 120px; border: 1.5px solid var(--gold); border-radius: 7px; background: rgba(0,0,0,0.25);
+      color: var(--gold); display: flex; flex-direction: column; justify-content: space-between; align-items: center;
+      padding: 0.4rem 0.25rem; text-align: center; font-size: 0.6rem; font-weight: 600; line-height: 1.2;
+      transition: transform 0.3s;
+    }
+    .mini.rev .mini-name { transform: rotate(180deg); }
+    .mini .mini-pos { font-size: 0.55rem; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.75; }
+    .mini .mini-glyph { font-size: 1.3rem; }
+    .sum-line { display: flex; justify-content: space-between; gap: 1rem; font-size: 0.9rem; padding: 0.4rem 0; border-bottom: 1px solid var(--purple-subtle); }
+    .sum-line span:first-child { color: var(--text-mid); }
+    .sum-line span:last-child { font-weight: 600; text-align: right; }
+    .sum-total { display: flex; justify-content: space-between; align-items: baseline; margin: 1rem 0 0.25rem; }
+    .sum-total .amt { font-family: 'DM Serif Display', serif; font-size: 2rem; color: var(--purple-dark); }
+    .sum-note { font-size: 0.78rem; color: var(--text-mid); margin-bottom: 1rem; }
+    .summary .btn-primary { width: 100%; text-align: center; }
+    .err { color: #b91c1c; font-size: 0.85rem; margin-top: 0.6rem; display: none; }
+
+    /* after-submit box */
+    .sent-box { display: none; margin-top: 1.25rem; background: var(--gold-pale); border: 1.5px solid #ecd28b; border-radius: var(--radius); padding: 1.25rem; font-size: 0.92rem; }
+    .sent-box h4 { font-size: 1rem; margin-bottom: 0.4rem; }
+    .sent-box pre { white-space: pre-wrap; background: var(--white); border-radius: 0.5rem; padding: 0.75rem; font-size: 0.8rem; margin: 0.75rem 0; max-height: 220px; overflow: auto; font-family: ui-monospace, Menlo, monospace; }
+
+    /* ─── FAQ ───────────────────────────────────────────── */
+    details { border: 1.5px solid var(--border); border-radius: 0.8rem; padding: 1rem 1.2rem; background: var(--white); }
+    details + details { margin-top: 0.75rem; }
+    summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+    summary::after { content: '+'; color: var(--purple); font-size: 1.2rem; line-height: 1; }
+    details[open] summary::after { content: '–'; }
+    details p { margin-top: 0.6rem; color: var(--text-mid); font-size: 0.93rem; }
+
+    /* ─── CTA + FOOTER ──────────────────────────────────── */
+    .cta { background: linear-gradient(135deg, #1e0a4c, #5b21b6); color: #fff; text-align: center; padding: 4rem 1.5rem; }
+    .cta h2 span { color: var(--gold); }
+    .cta p { color: rgba(255,255,255,0.8); max-width: 520px; margin: 0 auto 1.75rem; }
+    footer { background: #120632; color: rgba(255,255,255,0.75); text-align: center; padding: 2.5rem 1.5rem; font-size: 0.88rem; }
+    .footer-brand { font-family: 'DM Serif Display', serif; color: var(--purple-light); font-size: 1.2rem; margin-bottom: 0.4rem; }
+    .footer-nav { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin: 1rem 0; }
+    .footer-nav a { color: rgba(255,255,255,0.75); text-decoration: none; }
+    .footer-nav a:hover { color: #fff; }
+    .footer-copy { font-size: 0.78rem; opacity: 0.6; }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════
+     NAVIGATION
+     ══════════════════════════════════════════════════════ -->
+<nav>
+  <a class="nav-logo" href="https://purplestarsigns.com">
+    <span class="nav-logo-text">☆ Purple Star Signs</span>
+  </a>
+  <button class="nav-toggle" aria-label="Open menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+  <ul class="nav-links">
+    <li><a href="https://purplestarsigns.com/products">Products</a></li>
+    <li><a href="https://purplestarsigns.com/gallery">Gallery</a></li>
+    <li><a href="https://purplestarsigns.com/about">About &amp; Reviews</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="tarot-card-reading-art.html" class="active">Tarot Reading Art</a></li>
+    <li><a href="#order" class="nav-quote">Start My Art</a></li>
+  </ul>
+</nav>
+
+
+<!-- ══════════════════════════════════════════════════════
+     HERO
+     ══════════════════════════════════════════════════════ -->
+<header class="hero">
+  <div class="hero-inner">
+    <div>
+      <span class="badge">Custom Tarot Reading Art</span>
+      <h1>Your reading meant something.<br><span>Hang it on your wall.</span></h1>
+      <p>Tell us the 3 or 4 cards you pulled and what the reading told you. We turn it into a one-of-a-kind piece of art — printed and finished in our Concord, NC studio on fine art paper or gallery canvas.</p>
+      <div class="hero-btns">
+        <a href="#order" class="btn-primary btn-gold">Turn My Reading Into Art</a>
+        <a href="#styles" class="btn-ghost">See Art Styles</a>
+      </div>
+      <p class="hero-note">✦ Prints from $49 · Canvas from $139 · Free proof before anything is printed</p>
+    </div>
+    <div class="hero-fan" aria-hidden="true">
+      <div class="fan-card"><span class="numeral">XVII</span><span class="glyph">✦</span><span class="cname">The Star</span></div>
+      <div class="fan-card"><span class="numeral">XVIII</span><span class="glyph">☾</span><span class="cname">The Moon</span></div>
+      <div class="fan-card"><span class="numeral">XIX</span><span class="glyph">☀</span><span class="cname">The Sun</span></div>
+      <div class="fan-card"><span class="numeral">XXI</span><span class="glyph">◎</span><span class="cname">The World</span></div>
+    </div>
+  </div>
+</header>
+
+
+<!-- ══════════════════════════════════════════════════════
+     HOW IT WORKS
+     ══════════════════════════════════════════════════════ -->
+<section class="section bg-subtle" id="how">
+  <div class="section-inner">
+    <span class="badge-outline">How It Works</span>
+    <h2>From your reading <span>to your wall.</span></h2>
+    <p class="section-sub">No design skills needed. You bring the cards and the meaning — we bring the art.</p>
+    <div class="steps">
+      <div class="step"><h3>Share your cards</h3><p>Pick the 3 or 4 cards from your reading, upright or reversed, and where each one fell.</p></div>
+      <div class="step"><h3>Tell us what it meant</h3><p>In your own words — the message, the feeling, the moment in your life. This is what we paint.</p></div>
+      <div class="step"><h3>Choose a style &amp; size</h3><p>Classic Rider–Waite or one of our original decks. Fine art print or gallery-wrapped canvas.</p></div>
+      <div class="step"><h3>Approve your proof</h3><p>We send a digital proof within 5 business days. One round of changes is included.</p></div>
+      <div class="step"><h3>We print &amp; deliver</h3><p>Printed in-house and shipped to you, or picked up free in Downtown Concord.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════
+     EXAMPLES — reading → art
+     Edit the EXAMPLES list in the script at the bottom.
+     ══════════════════════════════════════════════════════ -->
+<section class="section" id="examples">
+  <div class="section-inner">
+    <span class="badge-outline">Real Readings, Real Art</span>
+    <h2>See how a reading <span>becomes art.</span></h2>
+    <p class="section-sub">Here are the cards that were pulled, what the reading said, and the piece we made from it.</p>
+    <div class="examples" id="examples-list"><!-- filled in by the script below --></div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════
+     ART STYLES
+     To add a sample picture for a style, put the image in
+     image/tarot/ with the file name shown below. Until then
+     a colored placeholder shows.
+     ══════════════════════════════════════════════════════ -->
+<section class="section" id="styles">
+  <div class="section-inner">
+    <span class="badge-outline">Choose Your Art Style</span>
+    <h2>Pick the <span>look of your deck.</span></h2>
+    <p class="section-sub">Every piece is made fresh for your reading — these styles set the mood. Tap one to choose it for your order.</p>
+
+    <div class="style-grid" id="style-grid">
+      <!-- filled in by the script below from the STYLES list -->
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════
+     PRICING
+     ══════════════════════════════════════════════════════ -->
+<section class="section bg-subtle" id="pricing">
+  <div class="section-inner">
+    <span class="badge-outline">Pricing</span>
+    <h2>Simple, <span>up-front prices.</span></h2>
+    <p class="section-sub">Price includes your custom design, a digital proof, one round of changes, and printing. Shipping is calculated when we send your proof — or pick up free in Concord.</p>
+    <div class="price-grid" id="price-grid"><!-- filled by script --></div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════
+     ORDER BUILDER
+     ══════════════════════════════════════════════════════ -->
+<section class="section" id="order">
+  <div class="section-inner">
+    <span class="badge-outline">Start Your Piece</span>
+    <h2>Tell us about <span>your reading.</span></h2>
+    <p class="section-sub">Takes about 3 minutes. Nothing is charged now — we review your reading, then send your proof and a secure payment link.</p>
+
+    <div class="builder">
+      <form id="order-form" novalidate>
+
+        <div class="panel">
+          <h3><span class="n">1</span> Your spread</h3>
+          <p class="hint">How many cards did you pull, and what kind of spread was it?</p>
+          <div class="seg" id="count-seg">
+            <button type="button" data-count="3" class="on">3 cards</button>
+            <button type="button" data-count="4">4 cards</button>
+          </div>
+          <label class="lbl" for="spread">Spread type</label>
+          <select id="spread"></select>
+        </div>
+
+        <div class="panel">
+          <h3><span class="n">2</span> Your cards</h3>
+          <p class="hint">Choose each card and whether it came up upright or reversed. You can rename the position if your reader used different ones.</p>
+          <div class="card-rows" id="card-rows"></div>
+        </div>
+
+        <div class="panel">
+          <h3><span class="n">3</span> What the reading told you</h3>
+          <p class="hint">This is the heart of your art. What did the reading mean? What was going on in your life? Any colors, symbols, people, or feelings you want us to include?</p>
+          <textarea id="meaning" placeholder="Example: I pulled this during a big move. The Tower felt like the old life falling away, the Star was hope that I'd land somewhere good, and the Sun felt like my daughter. I'd love warm golds and something that feels like a new beginning…"></textarea>
+          <div class="row" style="margin-top:1rem; margin-bottom:0">
+            <div>
+              <label class="lbl" for="title">Title for your piece <span style="font-weight:400;color:var(--text-mid)">(optional)</span></label>
+              <input type="text" id="title" placeholder="e.g. The Year I Began Again" />
+            </div>
+            <div>
+              <label class="lbl" for="date">Date of the reading <span style="font-weight:400;color:var(--text-mid)">(optional)</span></label>
+              <input type="text" id="date" placeholder="e.g. Full moon, Oct 2026" />
+            </div>
+          </div>
+          <label class="check"><input type="checkbox" id="show-text" checked /> Include the card names and my title on the artwork</label>
+        </div>
+
+        <div class="panel">
+          <h3><span class="n">4</span> Art style</h3>
+          <p class="hint">Chosen above — or change it here.</p>
+          <select id="style-select"></select>
+        </div>
+
+        <div class="panel">
+          <h3><span class="n">5</span> Print or canvas</h3>
+          <p class="hint">Fine art prints are on heavy matte paper, ready to frame. Canvas comes gallery-wrapped and ready to hang.</p>
+          <div class="seg" id="format-seg"></div>
+          <div class="opt-grid" id="size-grid"></div>
+          <label class="check"><input type="checkbox" id="rush" /> <span>Rush my proof — within 2 business days (<b id="rush-price"></b>)</span></label>
+          <label class="check"><input type="checkbox" id="digital" /> <span>Add the high-res digital file for phone wallpaper &amp; sharing (<b id="digital-price"></b>)</span></label>
+        </div>
+
+        <div class="panel">
+          <h3><span class="n">6</span> Your details</h3>
+          <p class="hint">So we can send your proof and payment link.</p>
+          <div class="row">
+            <div><label class="lbl" for="name">Name</label><input type="text" id="name" autocomplete="name" /></div>
+            <div><label class="lbl" for="email">Email</label><input type="email" id="email" autocomplete="email" /></div>
+          </div>
+          <div class="row" style="margin-bottom:0">
+            <div><label class="lbl" for="phone">Phone <span style="font-weight:400;color:var(--text-mid)">(optional)</span></label><input type="tel" id="phone" autocomplete="tel" /></div>
+            <div>
+              <label class="lbl" for="delivery">Delivery</label>
+              <select id="delivery">
+                <option>Ship to me</option>
+                <option>Free pickup — Downtown Concord, NC</option>
+              </select>
+            </div>
+          </div>
+          <label class="check"><input type="checkbox" id="gift" /> This is a gift (we'll leave the price off the package)</label>
+        </div>
+      </form>
+
+      <!-- ── live summary ── -->
+      <aside class="summary">
+        <div class="panel">
+          <h3 style="margin-bottom:0.9rem">Your piece</h3>
+          <div class="spread-preview" id="preview"></div>
+          <div id="sum-lines"></div>
+          <div class="sum-total"><span>Estimated total</span><span class="amt" id="sum-total">$0</span></div>
+          <p class="sum-note">Plus shipping if shipped. Nothing is charged until you approve your proof.</p>
+          <button type="button" class="btn-primary" id="submit-btn">Send My Reading ✦</button>
+          <p class="err" id="err"></p>
+          <div class="sent-box" id="sent-box">
+            <h4>✦ Almost done — check your email app</h4>
+            <p>Your email app should have opened with your reading filled in. Just press <b>Send</b>. If nothing opened, copy your order below and email it to <a href="mailto:info@purplestarsigns.com">info@purplestarsigns.com</a>.</p>
+            <pre id="order-text"></pre>
+            <button type="button" class="btn-outline" id="copy-btn">Copy my order</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════
+     FAQ
+     ══════════════════════════════════════════════════════ -->
+<section class="section bg-subtle" id="faq">
+  <div class="section-inner" style="max-width:780px">
+    <span class="badge-outline">Questions</span>
+    <h2>Good to <span>know.</span></h2>
+    <div style="margin-top:1.5rem">
+      <details><summary>Do I need to have had a reading already?</summary><p>Yes — bring a reading you've done yourself, one from a friend, or one from your favorite reader. Pull your 3 or 4 cards, write down what they meant to you, and we'll take it from there.</p></details>
+      <details><summary>Will it look exactly like the tarot cards?</summary><p>No — and that's the point. We create a new, single piece of art that brings your cards together into one scene in the style you choose. Your cards' symbols and meaning guide the design.</p></details>
+      <details><summary>How long does it take?</summary><p>Your digital proof arrives within 5 business days (2 with Rush). After you approve and pay, prints are ready in 2–3 business days and canvas in 3–5, plus shipping time.</p></details>
+      <details><summary>What if I don't love the proof?</summary><p>One round of changes is included with every order. Extra rounds are $25 each. You never pay for printing until you've approved the design.</p></details>
+      <details><summary>How do I pay?</summary><p>When we send your proof we include a secure QuickBooks payment link. Pay by card — no account needed. Your piece goes to print once payment is in.</p></details>
+      <details><summary>Is the Rider–Waite art really OK to use?</summary><p>Yes. The original 1909 Rider–Waite–Smith artwork by Pamela Colman Smith is in the public domain in the United States. Our versions are newly drawn for your reading.</p></details>
+      <details><summary>Can I get a style that isn't listed?</summary><p>Sometimes! Pick "Something Else" as your style and describe what you have in mind. We'll let you know if we can do it and quote any difference in price.</p></details>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════
+     CTA + FOOTER
+     ══════════════════════════════════════════════════════ -->
+<section class="cta">
+  <h2>The cards spoke. <span>Let's make it last.</span></h2>
+  <p>A reading is a moment. Art keeps it. Start yours in about 3 minutes.</p>
+  <a href="#order" class="btn-primary btn-gold">Turn My Reading Into Art</a>
+</section>
+
+<footer>
+  <div class="footer-brand">☆ Purple Star Signs</div>
+  <div>32 Union St S · Concord, NC 28025 · <a href="tel:7047234020" style="color:var(--purple-light);">(704) 723-4020</a></div>
+  <ul class="footer-nav">
+    <li><a href="https://purplestarsigns.com">Home</a></li>
+    <li><a href="https://purplestarsigns.com/gallery">Gallery</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="tarot-card-reading-art.html">Tarot Reading Art</a></li>
+  </ul>
+  <div class="footer-copy">© 2026 Purple Star Signs · Concord, NC · Tarot art is for inspiration and enjoyment.</div>
+</footer>
+
+
+<!-- ══════════════════════════════════════════════════════
+     PAGE SCRIPT
+     ★ EASY-TO-CHANGE SETTINGS ARE AT THE TOP ★
+     ══════════════════════════════════════════════════════ -->
+<script>
+/* ─────────────────────────────────────────────────────────
+   1. YOUR EMAIL — where orders are sent
+   ───────────────────────────────────────────────────────── */
+const ORDER_EMAIL = 'info@purplestarsigns.com';
+
+/* ─────────────────────────────────────────────────────────
+   2. ART STYLES — rename, reword, add or remove freely.
+      "image" is the sample picture file (optional).
+      "extra" is an added cost for that style (0 = none).
+   ───────────────────────────────────────────────────────── */
+const STYLES = [
+  { id: 'rws',      tag: 'Classic · Public Domain', name: 'Classic Rider–Waite',
+    desc: 'The timeless tarot look — ink lines, soft watercolor, and the symbols every reader knows, gathered into one scene.',
+    image: 'image/tarot/classic-illustrated-reading.webp', color: 'linear-gradient(160deg,#c2410c,#facc15)', extra: 0 },
+  { id: 'diorama',  tag: 'Purple Star Original', name: 'Diorama',
+    desc: 'Your reading built as a 3-D scene inside a gold-framed glass case — crystals, objects, and color you can almost step into.',
+    image: 'image/tarot/diorama-voyages-core.webp', color: 'linear-gradient(160deg,#065f46,#a78bfa)', extra: 0 },
+  { id: 'gilded',   tag: 'Purple Star Original', name: 'Gilded Relief',
+    desc: 'Your cards sculpted in raised brass and gold, like an heirloom plaque — rich, timeless, and made to last.',
+    image: 'image/tarot/gilded-relief-chariot.webp', color: 'linear-gradient(160deg,#3f2d0c,#d4a537)', extra: 0 },
+  { id: 'cosmic',   tag: 'Purple Star Original', name: 'Cosmic Deck',
+    desc: 'Bright, detailed, and full of galaxies — classic tarot characters reimagined among the stars.',
+    image: 'image/tarot/cosmic-jester-fool.webp', color: 'linear-gradient(160deg,#0f0526,#7c3aed)', extra: 0 },
+  { id: 'custom',   tag: 'Ask Us', name: 'Something Else',
+    desc: 'Have a different style in mind? Describe it in your reading notes and we\'ll quote it.',
+    image: '', color: 'linear-gradient(160deg,#4c1d95,#d4a537)', extra: 0 },
+];
+
+/* ─────────────────────────────────────────────────────────
+   3. PRICES — change any number here and the whole page
+      (price table + order total) updates automatically.
+   ───────────────────────────────────────────────────────── */
+const FORMATS = {
+  print:  { label: 'Fine Art Print', sub: 'Heavy matte archival paper — ready to frame',
+            sizes: { '8×10': 49, '11×14': 69, '16×20': 99, '18×24': 129 } },
+  canvas: { label: 'Gallery Canvas', sub: '1.5" gallery wrap — ready to hang, no frame needed',
+            sizes: { '11×14': 139, '16×20': 179, '18×24': 219, '24×36': 299 } },
+};
+const FOUR_CARD_EXTRA = 15;  // added when the reading has 4 cards
+const RUSH_PRICE      = 25;
+const DIGITAL_PRICE   = 20;
+
+/* ─────────────────────────────────────────────────────────
+   4. SPREADS — the position names for each spread
+   ───────────────────────────────────────────────────────── */
+const SPREADS = {
+  3: [
+    { name: 'Past · Present · Future',        pos: ['Past', 'Present', 'Future'] },
+    { name: 'Situation · Action · Outcome',   pos: ['Situation', 'Action', 'Outcome'] },
+    { name: 'Mind · Body · Spirit',           pos: ['Mind', 'Body', 'Spirit'] },
+    { name: 'You · Them · The Relationship',  pos: ['You', 'Them', 'The Relationship'] },
+    { name: 'Other / my own',                 pos: ['Card 1', 'Card 2', 'Card 3'] },
+  ],
+  4: [
+    { name: 'Past · Present · Future · Advice',          pos: ['Past', 'Present', 'Future', 'Advice'] },
+    { name: 'Situation · Challenge · Advice · Outcome',  pos: ['Situation', 'Challenge', 'Advice', 'Outcome'] },
+    { name: 'The Four Elements',                         pos: ['Fire', 'Water', 'Air', 'Earth'] },
+    { name: 'Other / my own',                            pos: ['Card 1', 'Card 2', 'Card 3', 'Card 4'] },
+  ],
+};
+
+/* ─────────────────────────────────────────────────────────
+   5. EXAMPLES — the "reading → art" showcase near the top.
+      Replace the sample text with your real examples.
+      "art" = your finished image file. Put it in image/tarot/.
+      "cardImage" (optional) = a picture of that card.
+      Add a 3rd example by copying one { ... } block.
+   ───────────────────────────────────────────────────────── */
+const EXAMPLES = [
+  {
+    title: 'New Beginnings, Justly Earned',
+    style: 'Gilded Relief',
+    cards: [
+      { pos: 'Card 1', card: 'Ace of Pentacles' },
+      { pos: 'Card 2', card: 'Justice' },
+      { pos: 'Card 3', card: 'Ace of Swords' },
+      { pos: 'Card 4', card: 'Queen of Pentacles' },
+    ],
+    reading: 'A new opportunity is being offered — something solid and real. Justice says it comes because the work was done honestly and fairly. The Ace of Swords brings a clear mind and the courage to cut through doubt, and the Queen of Pentacles shows who I become: grounded, generous, and secure.',
+    art: 'image/tarot/gilded-new-beginnings.webp',
+  },
+  {
+    title: 'The Turning Season',
+    style: 'Classic Rider–Waite',
+    cards: [
+      { pos: 'Card 1', card: 'Ace of Pentacles' },
+      { pos: 'Card 2', card: 'The Empress' },
+      { pos: 'Card 3', card: 'Wheel of Fortune' },
+      { pos: 'Card 4', card: 'The Hermit' },
+    ],
+    reading: 'A gift is placed in my hand — a new start I can actually hold. The Empress says to nurture it and let it grow in its own time. The Wheel of Fortune reminds me the season is turning in my favor, and the Hermit lights the way: trust my own inner guidance as I walk forward.',
+    art: 'image/tarot/classic-illustrated-reading.webp',
+  },
+  {
+    title: 'The Voyage\'s Core',
+    style: 'Diorama',
+    cards: [
+      { pos: 'Balance',     card: 'Temperance' },
+      { pos: 'Transfigure', card: 'Death' },
+      { pos: 'Illumination', card: 'The Star' },
+    ],
+    reading: 'Balance first — blending the old and the new without spilling a drop. Then transformation: letting the old shape fall away so something clearer can form. And finally illumination — the light that comes through once everything is in its right place.',
+    art: 'image/tarot/diorama-voyages-core.webp',
+  },
+];
+
+/* ═════════ You shouldn't need to change anything below ═════════ */
+
+const MAJORS = ['The Fool','The Magician','The High Priestess','The Empress','The Emperor','The Hierophant','The Lovers','The Chariot','Strength','The Hermit','Wheel of Fortune','Justice','The Hanged Man','Death','Temperance','The Devil','The Tower','The Star','The Moon','The Sun','Judgement','The World'];
+const SUITS  = { Wands: '🜂', Cups: '🜄', Swords: '🜁', Pentacles: '🜃' };
+const RANKS  = ['Ace','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Page','Knight','Queen','King'];
+const ROMAN  = ['0','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI'];
+
+const state = { count: 3, spread: 0, style: 'rws', format: 'print', size: '11×14', cards: [] };
+const $ = id => document.getElementById(id);
+const money = n => '$' + n.toFixed(0);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
+
+function cardOptions() {
+  let h = '<option value="">— choose a card —</option><optgroup label="Major Arcana">';
+  MAJORS.forEach((m, i) => h += `<option>${ROMAN[i]} · ${m}</option>`);
+  h += '</optgroup>';
+  Object.keys(SUITS).forEach(s => {
+    h += `<optgroup label="${s}">`;
+    RANKS.forEach(r => h += `<option>${r} of ${s}</option>`);
+    h += '</optgroup>';
+  });
+  return h;
+}
+function glyphFor(card) {
+  if (!card) return '?';
+  const suit = Object.keys(SUITS).find(s => card.endsWith(s));
+  return suit ? SUITS[suit] : '✦';
+}
+
+/* styles */
+function renderStyles() {
+  $('style-grid').innerHTML = STYLES.map(s => `
+    <button type="button" class="style-card${s.id === state.style ? ' selected' : ''}" data-style="${s.id}">
+      <div class="style-img" style="background:${s.color}">
+        <div class="ph">${esc(s.name)}<small>sample coming soon</small></div>
+        ${s.image ? `<img src="${encodeURI(s.image)}" alt="${esc(s.name)} tarot art style sample" loading="lazy" onerror="this.remove()">` : ''}
+        <span class="style-check">✓</span>
+      </div>
+      <div class="style-info">
+        <div class="style-tag">${esc(s.tag)}</div>
+        <div class="style-name">${esc(s.name)}</div>
+        <p class="style-desc">${esc(s.desc)}</p>
+      </div>
+    </button>`).join('');
+  $('style-select').innerHTML = STYLES.map(s => `<option value="${s.id}"${s.id === state.style ? ' selected' : ''}>${esc(s.name)}${s.extra ? ' (+' + money(s.extra) + ')' : ''}</option>`).join('');
+}
+$('style-grid').addEventListener('click', e => {
+  const b = e.target.closest('[data-style]'); if (!b) return;
+  state.style = b.dataset.style; renderStyles(); update();
+});
+$('style-select').addEventListener('change', e => { state.style = e.target.value; renderStyles(); update(); });
+
+/* pricing table */
+function renderPriceTable() {
+  $('price-grid').innerHTML = Object.entries(FORMATS).map(([k, f]) => `
+    <div class="price-box${k === 'canvas' ? ' featured' : ''}">
+      ${k === 'canvas' ? '<span class="pill-gold">Most loved</span>' : ''}
+      <h3>${f.label}</h3><p class="pb-sub">${f.sub}</p>
+      <ul>${Object.entries(f.sizes).map(([s, p]) => `<li><span>${s}"</span><b>${money(p)}</b></li>`).join('')}</ul>
+    </div>`).join('') + `
+    <div class="price-box">
+      <h3>Add-ons</h3><p class="pb-sub">Optional extras</p>
+      <ul>
+        <li><span>4-card reading</span><b>+${money(FOUR_CARD_EXTRA)}</b></li>
+        <li><span>Rush proof (2 days)</span><b>+${money(RUSH_PRICE)}</b></li>
+        <li><span>High-res digital file</span><b>+${money(DIGITAL_PRICE)}</b></li>
+        <li><span>Extra change round</span><b>+$25</b></li>
+      </ul>
+    </div>`;
+  $('rush-price').textContent = '+' + money(RUSH_PRICE);
+  $('digital-price').textContent = '+' + money(DIGITAL_PRICE);
+}
+
+/* spread + cards */
+function renderSpread() {
+  $('spread').innerHTML = SPREADS[state.count].map((s, i) => `<option value="${i}">${s.name}</option>`).join('');
+  state.spread = 0;
+  renderCardRows();
+}
+function renderCardRows() {
+  const pos = SPREADS[state.count][state.spread].pos;
+  const old = state.cards;
+  state.cards = pos.map((p, i) => ({ pos: (old[i] && old[i].custom) ? old[i].pos : p, custom: old[i] && old[i].custom, card: old[i] ? old[i].card : '', rev: old[i] ? old[i].rev : false }));
+  const opts = cardOptions();
+  $('card-rows').innerHTML = state.cards.map((c, i) => `
+    <div class="card-row">
+      <div>
+        <label class="lbl" for="pos${i}">Position ${i + 1}</label>
+        <input type="text" id="pos${i}" data-i="${i}" data-f="pos" value="${esc(c.pos)}" />
+      </div>
+      <div>
+        <label class="lbl" for="card${i}">Card</label>
+        <select id="card${i}" data-i="${i}" data-f="card">${opts}</select>
+      </div>
+      <div>
+        <label class="lbl" for="rev${i}">Came up</label>
+        <select id="rev${i}" data-i="${i}" data-f="rev"><option value="0">Upright</option><option value="1">Reversed</option></select>
+      </div>
+    </div>`).join('');
+  state.cards.forEach((c, i) => { $('card' + i).value = c.card; $('rev' + i).value = c.rev ? '1' : '0'; });
+  update();
+}
+$('card-rows').addEventListener('input', e => {
+  const i = e.target.dataset.i, f = e.target.dataset.f; if (i === undefined) return;
+  const c = state.cards[i];
+  if (f === 'pos') { c.pos = e.target.value; c.custom = true; }
+  if (f === 'card') c.card = e.target.value;
+  if (f === 'rev') c.rev = e.target.value === '1';
+  update();
+});
+$('count-seg').addEventListener('click', e => {
+  const b = e.target.closest('[data-count]'); if (!b) return;
+  state.count = +b.dataset.count;
+  [...$('count-seg').children].forEach(x => x.classList.toggle('on', x === b));
+  renderSpread();
+});
+$('spread').addEventListener('change', e => {
+  state.spread = +e.target.value;
+  state.cards.forEach(c => c.custom = false);
+  renderCardRows();
+});
+
+/* format + size */
+function renderFormat() {
+  $('format-seg').innerHTML = Object.entries(FORMATS).map(([k, f]) => `<button type="button" data-format="${k}" class="${k === state.format ? 'on' : ''}">${f.label}</button>`).join('');
+  const sizes = FORMATS[state.format].sizes;
+  if (!sizes[state.size]) state.size = Object.keys(sizes)[1] || Object.keys(sizes)[0];
+  $('size-grid').innerHTML = Object.entries(sizes).map(([s, p]) => `<button type="button" class="opt${s === state.size ? ' on' : ''}" data-size="${s}"><b>${s}"</b><span>${money(p)}</span></button>`).join('');
+  update();
+}
+$('format-seg').addEventListener('click', e => { const b = e.target.closest('[data-format]'); if (!b) return; state.format = b.dataset.format; renderFormat(); });
+$('size-grid').addEventListener('click', e => { const b = e.target.closest('[data-size]'); if (!b) return; state.size = b.dataset.size; renderFormat(); });
+['rush', 'digital'].forEach(id => $(id).addEventListener('change', update));
+
+/* totals + preview */
+function total() {
+  const style = STYLES.find(s => s.id === state.style);
+  let t = FORMATS[state.format].sizes[state.size] + (style.extra || 0);
+  if (state.count === 4) t += FOUR_CARD_EXTRA;
+  if ($('rush').checked) t += RUSH_PRICE;
+  if ($('digital').checked) t += DIGITAL_PRICE;
+  return t;
+}
+function update() {
+  const style = STYLES.find(s => s.id === state.style);
+  $('preview').innerHTML = state.cards.map(c => {
+    const nm = c.card ? c.card.replace(/^[IVXL0]+ · /, '') : 'Choose a card';
+    return `<div class="mini${c.rev ? ' rev' : ''}"><span class="mini-pos">${esc(c.pos || '')}</span><span class="mini-glyph">${glyphFor(c.card)}</span><span class="mini-name">${esc(nm)}</span></div>`;
+  }).join('');
+  const lines = [
+    ['Style', style.name],
+    ['Format', FORMATS[state.format].label],
+    ['Size', state.size + '"'],
+    ['Cards', state.count],
+  ];
+  if ($('rush').checked) lines.push(['Rush proof', '+' + money(RUSH_PRICE)]);
+  if ($('digital').checked) lines.push(['Digital file', '+' + money(DIGITAL_PRICE)]);
+  $('sum-lines').innerHTML = lines.map(([a, b]) => `<div class="sum-line"><span>${a}</span><span>${esc(b)}</span></div>`).join('');
+  $('sum-total').textContent = money(total());
+}
+
+/* submit */
+function buildOrderText() {
+  const style = STYLES.find(s => s.id === state.style);
+  const L = [];
+  L.push('TAROT READING ART — NEW ORDER REQUEST', '');
+  L.push('Name: ' + $('name').value.trim());
+  L.push('Email: ' + $('email').value.trim());
+  if ($('phone').value.trim()) L.push('Phone: ' + $('phone').value.trim());
+  L.push('Delivery: ' + $('delivery').value);
+  if ($('gift').checked) L.push('GIFT — leave price off the package');
+  L.push('', 'SPREAD: ' + SPREADS[state.count][state.spread].name + ' (' + state.count + ' cards)');
+  state.cards.forEach((c, i) => L.push(`  ${i + 1}. ${c.pos}: ${c.card}${c.rev ? ' (REVERSED)' : ''}`));
+  L.push('', 'WHAT THE READING MEANT:', $('meaning').value.trim(), '');
+  if ($('title').value.trim()) L.push('Title: ' + $('title').value.trim());
+  if ($('date').value.trim()) L.push('Reading date: ' + $('date').value.trim());
+  L.push('Show card names/title on art: ' + ($('show-text').checked ? 'Yes' : 'No'));
+  L.push('', 'ART STYLE: ' + style.name);
+  L.push('FORMAT: ' + FORMATS[state.format].label + ' — ' + state.size + '"');
+  if ($('rush').checked) L.push('Rush proof: Yes');
+  if ($('digital').checked) L.push('Digital file: Yes');
+  L.push('ESTIMATED TOTAL: ' + money(total()) + ' (+ shipping if shipped)');
+  return L.join('\n');
+}
+$('submit-btn').addEventListener('click', () => {
+  const problems = [];
+  if (state.cards.some(c => !c.card)) problems.push('choose all ' + state.count + ' cards');
+  if ($('meaning').value.trim().length < 15) problems.push('tell us a little about what your reading meant');
+  if (!$('name').value.trim()) problems.push('add your name');
+  if (!/^\S+@\S+\.\S+$/.test($('email').value.trim())) problems.push('add a valid email');
+  if (problems.length) {
+    $('err').textContent = 'Almost there — please ' + problems.join(', ') + '.';
+    $('err').style.display = 'block';
+    return;
+  }
+  $('err').style.display = 'none';
+  const text = buildOrderText();
+  $('order-text').textContent = text;
+  $('sent-box').style.display = 'block';
+  const subject = 'Tarot Reading Art Order — ' + $('name').value.trim();
+  window.location.href = 'mailto:' + ORDER_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);
+});
+$('copy-btn').addEventListener('click', () => {
+  const t = $('order-text').textContent;
+  (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(
+    () => $('copy-btn').textContent = 'Copied ✓',
+    () => { const r = document.createRange(); r.selectNodeContents($('order-text')); getSelection().removeAllRanges(); getSelection().addRange(r); }
+  );
+});
+
+/* examples */
+function renderExamples() {
+  $('examples-list').innerHTML = EXAMPLES.map((ex, n) => `
+    <article class="example">
+      <div class="ex-text">
+        <div class="ex-label">The Reading</div>
+        <div class="ex-title">${esc(ex.title)}</div>
+        <div class="ex-cards">${ex.cards.map(c => `
+          <div class="ex-card${c.reversed ? ' rev' : ''}">
+            ${c.cardImage ? `<img src="${encodeURI(c.cardImage)}" alt="${esc(c.card)}" loading="lazy" onerror="this.remove()">` : ''}
+            <span class="p">${esc(c.pos)}</span><span class="g">${glyphFor(c.card)}</span>
+            <span class="nm">${esc(c.card)}${c.reversed ? ' (R)' : ''}</span>
+          </div>`).join('')}
+        </div>
+        <p class="ex-reading">"${esc(ex.reading)}"</p>
+        <p class="ex-meta">✦ Art style: ${esc(ex.style)}${ex.format ? ' · ' + esc(ex.format) : ''}</p>
+      </div>
+      <div class="ex-arrow" aria-hidden="true">➜</div>
+      <div class="ex-art" style="background:linear-gradient(160deg,#1e0a4c,${n % 2 ? '#7c3aed' : '#b45309'})">
+        <div class="ph">${esc(ex.title)}<small>finished art photo goes here</small></div>
+        <img src="${encodeURI(ex.art)}" alt="${esc(ex.title)} — custom tarot reading art made from ${esc(ex.cards.map(c => c.card).join(', '))}" loading="lazy" onerror="this.remove()">
+      </div>
+    </article>`).join('');
+}
+
+/* start */
+renderExamples();
+renderStyles();
+renderPriceTable();
+renderFormat();
+renderSpread();
+</script>
+
+</body>
+</html>
